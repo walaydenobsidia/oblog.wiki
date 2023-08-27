@@ -8,5 +8,12 @@
 
 ![image](https://github.com/walaydenobsidia/oblog/assets/129836729/34dfb36b-bff9-4586-a708-9ae8aeb87e00)
 
+![image](https://github.com/walaydenobsidia/oblog/assets/129836729/f4570c16-88d8-4220-86c8-bb42ffe6bd5b)
 
+![image](https://github.com/walaydenobsidia/oblog/assets/129836729/185a9bbe-f884-496e-9260-ecd10e575175)
 
+![image](https://github.com/walaydenobsidia/oblog/assets/129836729/b89af58f-645f-4ef4-a680-6de0e1c88b1e)
+
+![image](https://github.com/walaydenobsidia/oblog/assets/129836729/fd004424-e1db-4894-a69f-dc11625db527)
+
+![image](https://github.com/walaydenobsidia/oblog/assets/129836729/c29c9cbd-a001-4dc6-b8f9-0ad90a71f9c1)
